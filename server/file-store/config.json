@@ -1,0 +1,34 @@
+{
+  "fileStates": [
+    "UnReviewed",
+    "Under Way",
+    "Help Needed",
+    "Complete"
+  ],
+  "partOptions": [
+    {
+      "type": "Header",
+      "color": "#E69F00"
+    },
+    {
+      "type": "Body",
+      "color": "#56B4E9"
+    },
+    {
+      "type": "Signature",
+      "color": "#009E73"
+    },
+    {
+      "type": "Disclaimer",
+      "color": "#0072B2"
+    },
+    {
+      "type": "Advertising",
+      "color": "#D55E00"
+    },
+    {
+      "type": "Antivirus",
+      "color": "#CC79A7"
+    }
+  ]
+}

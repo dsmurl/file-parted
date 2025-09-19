@@ -1,0 +1,45 @@
+.App {
+  /* COLORS */
+  --color-white: #FFFFFF;
+  --color-gray-00: #f1f1f1;
+  --color-gray-01: #CCCCCC;
+  --color-gray-02: #999999;
+  --color-gray-03: #666666;
+  --color-gray-04: #454545;
+  --color-black: #000000;
+
+  --color-light-blue: #7fdbff;
+  --color-dark-blue: #001f3f;
+  --color-blue: #0074d9;
+  --color-link-blue: blue;
+  --color-light-green: lightgreen;
+  --color-dark-green: #00af00;
+  --color-green: #00ff00;
+  --color-light-orange: rgba(255, 165, 0, 0.50);
+  --color-dark-orange: #af7000;
+  --color-orange: orange;
+  --color-light-red: pink;
+  --color-dark-red: #af0000;
+  --color-red: red;
+
+
+/* FONTS */
+  --primary-font: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  --secondary-font: 'Ubuntu', 'Helvetica', 'Arial', sans-serif;
+  --ternary-font: monospace, 'Helvetica', 'Arial', sans-serif;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+}
+
+body {
+  overflow: scroll;
+}
+
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+
